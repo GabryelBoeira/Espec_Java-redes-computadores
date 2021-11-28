@@ -10,6 +10,6 @@ Com o objetivo de trabalhar com protocolos de comunicação TCP, UDP e Java RMI,
 
 - [Atividade 02](https://github.com/GabryelBoeira/Java_Redes_Computadores/tree/main/Atividade02): TCP e múltiplos acessos.
 
-- [Atividade 03](https://github.com/GabryelBoeira/Java_Redes_Computadores/tree/main/Atividade03):Transmissão de objetos com TCP.
+- [Atividade 03](https://github.com/GabryelBoeira/Java_Redes_Computadores/tree/main/Atividade03): Transmissão de objetos com TCP.
 
-- [Atividade 04](https://github.com/GabryelBoeira/Java_Redes_Computadores/tree/main/Atividade04): Múltiplos acessos com objeto
+- [Atividade 04](https://github.com/GabryelBoeira/Java_Redes_Computadores/tree/main/Atividade04): Múltiplos acessos com objeto  com TCP
