@@ -40,7 +40,7 @@ public class Cliente implements ActionListener {
 	public void enviarPessoaServidor(final Pessoa pessoa) {
 		String resultado = "Falha na tentativa de acessar o servidor";
 		try {
-			socket = new Socket("localhost", 50000);
+			socket = new Socket("127.0.0.1", 50000);
 			entrada = new DataInputStream(socket.getInputStream());
 			saida = new ObjectOutputStream(socket.getOutputStream());
 			saida.writeObject(pessoa);

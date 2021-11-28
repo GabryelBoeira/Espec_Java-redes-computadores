@@ -5,8 +5,6 @@ import java.io.Serializable;
 public class Pessoa implements Serializable {
 
 	/**
-	 * Criado pelo eclipse
-	 * 
 	 * @author gabryel
 	 * @since 28/11/2021
 	 */
@@ -32,11 +30,17 @@ public class Pessoa implements Serializable {
 		this.nome = nome;
 	}
 
+	
 	public Integer getIdade() {
 		return idade;
 	}
 
 	public void setIdade(Integer idade) {
 		this.idade = idade;
+	}
+	
+	@Override
+	public String toString() {
+		return "Pessoa [" + (nome != null ? "nome=" + nome + ", " : "") + (idade != null ? "idade=" + idade : "") + "]";
 	}
 }
