@@ -1,8 +1,6 @@
 package com.br.espec.gabryel.socket.servidor;
 
-import java.io.DataInputStream;
 import java.io.DataOutputStream;
-import java.io.ObjectInput;
 import java.io.ObjectInputStream;
 import java.net.ServerSocket;
 import java.net.Socket;
@@ -15,7 +13,7 @@ public class Servidor {
 	private static ServerSocket serverSocket;
 
 	private static ObjectInputStream entradaObjetos;
-	//private static DataOutputStream saida;
+	private static DataOutputStream saida;
 
 	public static void main(String[] args) {
 
@@ -28,17 +26,31 @@ public class Servidor {
 			socket = serverSocket.accept();// cria o canal de comunicação para a entrada de dados
 
 			entradaObjetos = new ObjectInputStream(socket.getInputStream());
-			Pessoa p = (Pessoa) entradaObjetos.readObject();
-			
-			System.out.println(p.toString());
-			
-			socket.close();
-			
+			saida = new DataOutputStream(socket.getOutputStream());
+			Pessoa pessoa = (Pessoa) entradaObjetos.readObject();
+
+			Boolean mensagem = null;
+
+			if (pessoa == null) {
+
+				mensagem = Boolean.FALSE;
+			} else if (pessoa.getNome() == null) {
+
+				mensagem = Boolean.FALSE;
+			} else if (pessoa.getIdade() == null) {
+
+				mensagem = Boolean.FALSE;
+			} else {
+
+				mensagem = Boolean.TRUE;
+			}
+
+			saida.writeBoolean(mensagem);
+			System.out.println("Servidor Finalizou");
 		} catch (Exception e) {
 
 			e.printStackTrace();
 		}
+
 	}
-
-
 }
