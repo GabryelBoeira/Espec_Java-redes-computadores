@@ -2,7 +2,7 @@
 
 ## Matéria da Especialização em Tecnologia Java pela UTFPR
 
-    Com o objetivo de trabalhar com protocolos de comunicação TCP, UDP e Java RMI, conceito de cliente e servidor, comunicação de pequenas aplicações em computadores em rede local, trabalhando com Java Socket.
+Com o objetivo de trabalhar com protocolos de comunicação TCP, UDP e Java RMI, conceito de cliente e servidor, comunicação de pequenas aplicações em computadores em rede local, trabalhando com Java Socket.
 
 ### Conteúdo:
 
