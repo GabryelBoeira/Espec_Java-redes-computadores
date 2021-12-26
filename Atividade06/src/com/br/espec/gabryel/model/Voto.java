@@ -4,19 +4,14 @@ import java.io.Serializable;
 
 public class Voto implements Serializable {
 
-	/**
-	 * @author gabryel
-	 * @since 12/12/2021
-	 * 
-	 */
 	private static final long serialVersionUID = 7246144215906585608L;
 
 	private Integer totalVotos;
 	private Candidato candidato;
 
-	Voto() {}
+	public Voto() {}
 
-	Voto(Integer totalVotos, Candidato candidato) {
+	public Voto(Integer totalVotos, Candidato candidato) {
 		super();
 		this.totalVotos = totalVotos;
 		this.candidato = candidato;
@@ -36,5 +31,14 @@ public class Voto implements Serializable {
 
 	public void setCandidato(Candidato candidato) {
 		this.candidato = candidato;
+	}
+
+	@Override
+	public String toString() {
+		final StringBuilder sb = new StringBuilder("Voto{");
+		sb.append(" totalVotos= ").append(totalVotos);
+		sb.append(" candidato= ").append(candidato.toString());
+		sb.append('}');
+		return sb.toString();
 	}
 }

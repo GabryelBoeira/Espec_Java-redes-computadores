@@ -8,9 +8,6 @@ import com.br.espec.gabryel.model.Voto;
 
 public interface ContarVotosService extends Remote{
 
-	Integer adicionarVotos(List<Voto> votoList) throws RemoteException;
-	
-	Integer atualizarVotos(List<Voto> votoList) throws RemoteException;
-	
-	void exibirParciais() throws RemoteException;
+	void adicionarVotos(List<Voto> votoList) throws RemoteException;
+
 }
